@@ -23,8 +23,6 @@ by **Shwarma0207**, licensed under
 
 I printed the parts in PLA on a Bambu Lab A1 mini.
 
-![3D parts](3d-parts.png)
-
 Model files are in the [3d-models](3d-models) folder.
 
 ## Wiring
