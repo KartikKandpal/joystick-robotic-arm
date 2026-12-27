@@ -15,6 +15,18 @@ A 3D printed robotic arm controlled by two joysticks to pick up and move small o
 - 3 LEDs, buzzer, reset button
 - 3D printed parts
 
+## 3D Printed Parts
+The 3D model is not my design. It is
+[4 DOF Robotic Arm (SG90, MG996R, Arduino)](PASTE_MODEL_LINK_HERE)
+by **Shwarma0207**, licensed under
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+
+I printed the parts in PLA on a Bambu Lab A1 mini.
+
+![3D parts](3d-parts.png)
+
+Model files are in the [3d-models](3d-models) folder.
+
 ## Wiring
 | Part | Connection |
 |---|---|
